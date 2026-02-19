@@ -9,7 +9,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api")
-@CrossOrigin
+@CrossOrigin(origins = "https://final-deployment-code.vercel.app")
 public class ExpenseController {
 
     @Autowired

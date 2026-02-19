@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:6789/api";
+const API_BASE = "https://final-deployment-code.onrender.com/api";
 
 // -------------------- MOCK DATA --------------------
 const MOCK_DATA = {
@@ -99,7 +99,7 @@ async function saveIncome() {
     }
   } catch (error) {
     console.error("Network error while saving income:", error);
-    alert("Connection error: Could not reach the backend server. Make sure it's running on port 6789.");
+    alert("Connection error: Could not reach the backend at " + API_BASE);
   }
 }
 
@@ -174,7 +174,7 @@ async function saveExpense() {
     }
   } catch (error) {
     console.error("Network error while saving expense:", error);
-    alert("Connection error: Could not reach the backend server. Make sure it's running on port 6789.");
+    alert("Connection error: Could not reach the backend at " + API_BASE);
   }
 }
 
